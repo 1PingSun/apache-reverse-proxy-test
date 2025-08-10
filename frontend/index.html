@@ -138,7 +138,9 @@
 
     <script>
         // 配置 API 基礎 URL
-        const API_BASE_URL = 'http://localhost:8080';
+        // 當使用 Apache 反向代理時，使用相對路徑
+        // 當直接測試時，可以改為 'http://localhost:8080'
+        const API_BASE_URL = './';
 
         // 顯示結果的輔助函數
         function showResult(elementId, content, type = 'success') {
